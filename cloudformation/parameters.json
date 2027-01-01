@@ -1,7 +1,17 @@
 {
-  "Environment": "devl",
-  "KmsKey": "SB-KMS",
   "ProjectName": "cfn-nstd",
-  "BucketBaseName": "s3-nested-stack",
-  "CiSuffix": ""
+  "WebACLName": "web-acl",
+  "Environment": "devl",
+  "Scope": "REGIONAL",
+  "RateLimit": "2000",
+  "EnableLogging": "true",
+  "CiSuffix": "",
+  "WebACLDescription": "WAF Web ACL with managed rules and rate limiting",
+  "EnableIpReputationRule": "true",
+  "EnableCommonRuleSet": "true",
+  "EnableKnownBadInputsRule": "true",
+  "EnableSQLiRule": "true",
+  "EnableRateLimitRule": "true",
+  "CiBuild": "false",
+  "ExternalLogGroupArn": ""
 }
